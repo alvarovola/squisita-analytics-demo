@@ -34,7 +34,6 @@ export default function SalesCalendar({ tickets }) {
   return (
     <Card
       title="Actividad diaria"
-      sub="Elige un día para ver qué se vendió"
       actions={<Select label="Mes" value={month} onChange={setMonth} options={months.toReversed().map((m) => [m, monthLabel(m)])} />}
     >
       <div className="grid gap-6 lg:grid-cols-[1fr_260px]">

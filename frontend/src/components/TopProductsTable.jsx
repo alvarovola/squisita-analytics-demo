@@ -1,4 +1,3 @@
-import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { euros, units } from '../lib/format'
 
@@ -12,8 +11,8 @@ export default function TopProductsTable({ products, period }) {
           <h2 className="font-bold tracking-tight">Lo que más factura</h2>
           <p className="text-xs mt-0.5" style={{ color: 'var(--text-secondary)' }}>{period}</p>
         </div>
-        <Link to="/products" className="focus-ring flex items-center gap-1.5 text-sm font-semibold" style={{ color: 'var(--accent-dark)' }}>
-          Ver márgenes <ArrowRight size={13} aria-hidden="true" />
+        <Link to="/products" className="focus-ring text-sm font-semibold" style={{ color: 'var(--accent-dark)' }}>
+          Ver márgenes
         </Link>
       </div>
       <table className="w-full text-sm">

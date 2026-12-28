@@ -32,14 +32,13 @@ export default function Dashboard({ data }) {
       )}
 
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
-        <PLSummaryCard label="Ingresos" value={latest.revenue} change={change('revenue')} theme="revenue" />
-        <PLSummaryCard label="Coste de producto" value={latest.cogs} change={change('cogs')} theme="cogs" lowerIsBetter />
-        <PLSummaryCard label="Margen bruto" value={latest.margin} change={change('margin')} theme="margin" />
+        <PLSummaryCard label="Ingresos" value={latest.revenue} change={change('revenue')} />
+        <PLSummaryCard label="Coste de producto" value={latest.cogs} change={change('cogs')} lowerIsBetter />
+        <PLSummaryCard label="Margen bruto" value={latest.margin} change={change('margin')} />
         <PLSummaryCard
           label="Margen bruto %"
           value={latest.marginPct}
           change={latest.marginPct - previous.marginPct}
-          theme="marginPct"
           isPercent
         />
       </div>

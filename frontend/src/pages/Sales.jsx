@@ -78,7 +78,7 @@ function Summary({ current, previous, range }) {
         </Card>
       </div>
 
-      <Card title="En resumen" sub="Frases que se calculan solas con los datos del periodo">
+      <Card title="En resumen">
         <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-2 text-sm list-disc pl-4">
           <li>Lo que más factura es <strong>{products[0].name}</strong>, con {euros(products[0].revenue)}.</li>
           <li>El mejor día fue el <strong>{longDay(bestDay.id)}</strong>, con {euros(bestDay.revenue)}.</li>
@@ -192,7 +192,7 @@ function Categories({ current }) {
         <ul className="space-y-4 text-sm">
           {rows.map((c) => (
             <li key={c.name}>
-              <span className="flex justify-between"><span className="capitalize font-medium">{c.name}</span><span className="tabular-nums">{euros(c.revenue)} · {percent(c.share)}</span></span>
+              <span className="flex justify-between"><span className="capitalize font-medium">{c.name}</span><span className="tabular-nums">{euros(c.revenue)} <span style={{ color: 'var(--text-muted)' }}>{percent(c.share)}</span></span></span>
               <Meter value={c.revenue} max={rows[0].revenue} />
             </li>
           ))}

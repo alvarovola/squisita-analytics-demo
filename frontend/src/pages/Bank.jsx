@@ -67,7 +67,7 @@ function Categories({ rows, closed }) {
         <ul className="grid lg:grid-cols-2 gap-x-10 gap-y-3 text-sm">
           {categories.map((c) => (
             <li key={c.category}>
-              <span className="flex justify-between"><span className="font-medium">{CATEGORIES[c.category]}</span><span className="tabular-nums">{euros(c.spent)} · {percent(c.share)}</span></span>
+              <span className="flex justify-between"><span className="font-medium">{CATEGORIES[c.category]}</span><span className="tabular-nums">{euros(c.spent)} <span style={{ color: 'var(--text-muted)' }}>{percent(c.share)}</span></span></span>
               <Meter value={c.spent} max={categories[0].spent} />
             </li>
           ))}

@@ -35,7 +35,7 @@ export default function Chart({ data, x, series, format, axisFormat = format, de
         {target && <ReferenceLine y={target} stroke="#4A4035" strokeDasharray="4 4" />}
         {series.map(({ key, name, color, line }) => line
           ? <Line key={key} dataKey={key} name={name} stroke={color} strokeWidth={2} dot={false} isAnimationActive={false} />
-          : <Bar key={key} dataKey={key} name={name} fill={color} radius={[4, 4, 0, 0]} maxBarSize={24} isAnimationActive={false} />)}
+          : <Bar key={key} dataKey={key} name={name} fill={color} radius={0} maxBarSize={24} isAnimationActive={false} />)}
       </ComposedChart>
     </ResponsiveContainer>
   )
